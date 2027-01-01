@@ -8,9 +8,14 @@ A native macOS app for [Tinydroid](https://github.com/zhinea/tinydroid) — Andr
 |---|---|---|
 | ![settings](assets/settings.png) | ![carlink](assets/carlink.png) | ![landscape](assets/landscape.png) |
 
-## Download
+## Install
 
-Grab `light-droid-v0.1.1-macos-arm64.zip` from [Releases](../../releases/tag/v0.1.1), unzip it, move `Tinydroid.app` to Applications and open it (ad-hoc signed; right-click → Open the first time if macOS complains).
+```sh
+brew tap 4nkitd/light-droid
+brew install --cask light-droid
+```
+
+Or grab `light-droid-v0.1.1-macos-arm64.zip` from [Releases](../../releases/tag/v0.1.1), unzip it, move `Tinydroid.app` to Applications and open it (ad-hoc signed; right-click → Open the first time if macOS complains).
 
 Apple silicon, macOS 13 or newer. Drag an APK onto the window to install it.
 
