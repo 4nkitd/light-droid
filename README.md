@@ -12,6 +12,7 @@ A native macOS app for [Tinydroid](https://github.com/zhinea/tinydroid) — Andr
 
 ```sh
 brew tap 4nkitd/light-droid
+brew trust 4nkitd/light-droid
 brew install --cask light-droid
 ```
 
